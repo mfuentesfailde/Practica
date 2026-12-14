@@ -1,0 +1,43 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <title>Morse Flash</title>
+</head>
+<body>
+  <main class="app">
+    <h1>MORSE TRADUCTOR</h1>
+    <p>Comunícate mediante luz</p>
+
+    <textarea
+      id="message"
+      placeholder="Escribe aqui el mensaje"
+    ></textarea>
+
+    <button id="translate">
+      Traducir a Morse
+    </button>
+
+    <div id="result">
+      Aquí aparecerá el código Morse
+    </div>
+
+    <div id="visualizer"></div>
+
+    <button id="send">
+      🔦 Transmitir con linterna
+    </button>
+
+    <button id="stop">
+      Detener transmisión
+    </button>
+
+    <p id="status">Preparado</p>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
