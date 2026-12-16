@@ -10,7 +10,8 @@ En la siguiente imagen se puede ver todos los elementos  de la aplicación, el p
 ## Requisitos 
 Windows 10/11, Linux o macOS
 8 GB de RAM
-
+Entorno para ejecutar la app
+Andoid Studio o Xcode
 ## Instalacción
 En la terminal del proyecyeto ejecutar los siguentes comandos:
 Npm install 
