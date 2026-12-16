@@ -4,7 +4,8 @@ Aplicación para traducir un texto a código morse y lo trasmite  con luz con la
 ## Características
 Se puede traducir un texto a código morse y muestra el resultado con líneas y puntos, después hay dos botones uno para empezar a trasmitir con la linterna y otro para detener la trasmisión.
 En la siguiente imagen se puede ver todos los elementos  de la aplicación, el pequeño circulo central sirve para indicar si la luz está encendida o no
-<img src="cap.png" alt="captura aplicacion"cc>
+<div><img src="cap.png" alt="captura aplicacion" width="50%" height="50%">
+</div>
 
 ## Requisitos 
 Windows 10/11, Linux o macOS
@@ -43,4 +44,5 @@ Diciembre 2026
 ## Licencia 
 El código de esta aplicación se distribuye bajo la licencia GNU General Public License v3.0 (GPL-3.0).
 Toda la documentación de la aplicación tiene la licencncia CC BY (Creative Commons con reconocimiento)
-<img src="cc.png" alt="imagen cc">
+<div>
+<img src="cc.png" alt="imagen cc"></div>
