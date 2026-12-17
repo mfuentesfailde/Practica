@@ -18,12 +18,12 @@ Npm install
 npm install @capacitor/ios 
 npm install @capacitor/Android
 
-# Ejecutar en ios 
+### Ejecutar en ios 
 Npx cap add ios  
 Npx cap sync ios  
 Npx cap open ios 
 
-# Ejecutar en android
+### Ejecutar en android
 Npx cap add android  
 Npx cap sync androd  
 Npx cap open android 
